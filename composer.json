@@ -1,0 +1,23 @@
+{
+    "name": "mauricioperera/wp-vector-search",
+    "description": "WordPress plugin that enhances search with vector similarity and BM25 hybrid search",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "mauricioperera/php-vector-store": "dev-main"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../php-vector-store"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "WPVectorSearch\\": "includes/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

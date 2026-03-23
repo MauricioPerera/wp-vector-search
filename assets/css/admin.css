@@ -1,0 +1,39 @@
+.wpvs-admin .wpvs-stats,
+.wpvs-admin .wpvs-api-key,
+.wpvs-admin .wpvs-reindex,
+.wpvs-admin .wpvs-docs {
+	margin: 20px 0;
+	padding: 15px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+}
+
+.wpvs-admin .wpvs-api-key code {
+	display: inline-block;
+	padding: 6px 12px;
+	background: #f0f0f1;
+	font-size: 14px;
+	user-select: all;
+}
+
+.wpvs-admin .wpvs-docs pre {
+	background: #23282d;
+	color: #eee;
+	padding: 15px;
+	border-radius: 4px;
+	overflow-x: auto;
+	font-size: 13px;
+	line-height: 1.6;
+	white-space: pre-wrap;
+}
+
+.wpvs-admin #wpvs-reindex-progress {
+	margin-top: 10px;
+}
+
+.wpvs-admin #wpvs-reindex-progress progress {
+	width: 300px;
+	height: 20px;
+	margin-right: 10px;
+}
