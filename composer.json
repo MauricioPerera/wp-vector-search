@@ -5,12 +5,12 @@
     "license": "GPL-2.0-or-later",
     "require": {
         "php": ">=8.1",
-        "mauricioperera/php-vector-store": "dev-main"
+        "mauricioperera/php-vector-store": "dev-master"
     },
     "repositories": [
         {
             "type": "path",
-            "url": "../php-vector-store"
+            "url": "D:/repos/php-vector-store"
         }
     ],
     "autoload": {
